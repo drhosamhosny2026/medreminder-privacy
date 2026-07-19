@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سياسة الخصوصية — MedReminder</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Cairo',sans-serif;background:#F7F8FA;color:#1F2937;line-height:1.9;}
+.top{background:linear-gradient(135deg,#0D7377,#0A5458);color:#fff;padding:40px 24px 32px;text-align:center;}
+.logo{width:64px;height:64px;background:rgba(255,255,255,.15);border-radius:18px;display:inline-flex;align-items:center;justify-content:center;font-size:32px;margin-bottom:12px;}
+.top h1{font-size:26px;font-weight:900;}
+.top p{font-size:13px;opacity:.85;margin-top:6px;}
+.wrap{max-width:760px;margin:0 auto;padding:32px 24px 60px;}
+.lang-switch{display:flex;gap:8px;justify-content:center;margin:-20px auto 28px;position:relative;z-index:2;}
+.lang-switch button{border:none;background:#fff;color:#0D7377;padding:8px 22px;border-radius:20px;font-family:inherit;font-weight:700;font-size:13px;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.08);transition:all .2s;}
+.lang-switch button.active{background:#0D7377;color:#fff;}
+.card{background:#fff;border-radius:16px;padding:28px 26px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.05);border:1px solid #EDF0F2;}
+h2{font-size:18px;color:#0B1D33;margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+h2 .n{width:26px;height:26px;background:#0D7377;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;}
+p,li{font-size:14.5px;color:#374151;}
+ul{margin:8px 0;padding-inline-start:22px;}
+li{margin-bottom:6px;}
+.hi{background:#F0FDFA;border:1px solid #99F6E4;border-radius:10px;padding:14px 16px;margin:12px 0;font-size:14px;color:#0F766E;}
+.mail{color:#0D7377;font-weight:700;text-decoration:none;}
+.updated{text-align:center;font-size:12px;color:#9CA3AF;margin-top:20px;}
+.lang-en{display:none;}
+body.show-en{direction:ltr;}
+body.show-en .lang-ar{display:none;}
+body.show-en .lang-en{display:block;}
+body.show-en ul{padding-inline-start:22px;}
+.lang-switch button{transition:background .2s,color .2s;}
+.lang-switch button.active{background:#0D7377 !important;color:#fff !important;}
+.foot{text-align:center;font-size:12px;color:#9CA3AF;padding:24px;}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="logo">💊</div>
+  <h1>MedReminder</h1>
+  <p class="lang-ar">سياسة الخصوصية</p>
+  <p class="lang-en">Privacy Policy</p>
+</div>
+
+<div class="lang-switch">
+  <button id="btn-ar" class="active" onclick="setLang('ar')">العربية</button>
+  <button id="btn-en" onclick="setLang('en')">English</button>
+</div>
+
+<div class="wrap">
+
+  <!-- ============ ARABIC ============ -->
+  <div class="lang-ar">
+    <div class="card">
+      <p>تطبيق <b>MedReminder</b> (تذكير الدواء) يحترم خصوصيتك ويلتزم بحمايتها. توضّح هذه السياسة البيانات التي نجمعها وكيفية استخدامها وحمايتها.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">1</span> البيانات التي نجمعها</h2>
+      <p>نجمع الحد الأدنى من البيانات اللازمة لتشغيل التطبيق:</p>
+      <ul>
+        <li><b>البريد الإلكتروني:</b> عند إنشاء حساب أو تسجيل الدخول (عبر البريد أو حساب Google).</li>
+        <li><b>بيانات الأدوية:</b> أسماء الأدوية والجرعات والمواعيد التي تُدخلها بنفسك.</li>
+        <li><b>معرّف الحساب:</b> رقم فريد يربط بياناتك بحسابك.</li>
+      </ul>
+      <div class="hi">لا نجمع موقعك الجغرافي، ولا جهات اتصالك، ولا أي بيانات من خارج التطبيق.</div>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">2</span> كيف نستخدم بياناتك</h2>
+      <ul>
+        <li>لعرض أدويتك وتذكيرك بمواعيد الجرعات.</li>
+        <li>لحفظ بياناتك ومزامنتها بأمان على حسابك.</li>
+        <li>للتحقق من هويتك عند تسجيل الدخول.</li>
+      </ul>
+      <p>لا نبيع بياناتك ولا نشاركها مع أي جهة لأغراض تسويقية.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">3</span> أين تُخزَّن بياناتك</h2>
+      <p>تُخزَّن بياناتك بأمان على خدمة <b>Google Firebase</b> (Firestore و Authentication)، وهي منصّة سحابية من Google تلتزم بمعايير حماية عالية. كل مستخدم يرى بياناته فقط، ولا يمكن لأي مستخدم آخر الوصول إليها.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">4</span> الإشعارات</h2>
+      <p>يستخدم التطبيق إشعارات محلية على جهازك لتذكيرك بمواعيد الدواء. هذه الإشعارات تُنشأ على جهازك ولا تمرّ عبر خوادمنا.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">5</span> حقوقك</h2>
+      <ul>
+        <li>يمكنك تعديل أو حذف أي دواء في أي وقت من داخل التطبيق.</li>
+        <li>يمكنك طلب حذف حسابك وكل بياناتك نهائيًا بمراسلتنا.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">6</span> خصوصية الأطفال</h2>
+      <p>التطبيق غير موجّه للأطفال دون 13 عامًا، ولا نجمع بياناتهم عن قصد.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">7</span> التواصل معنا</h2>
+      <p>لأي استفسار أو لطلب حذف بياناتك، راسلنا على:</p>
+      <p><a class="mail" href="mailto:support@ascendrabyhosam.com">support@ascendrabyhosam.com</a></p>
+    </div>
+
+    <p class="updated">آخر تحديث: يوليو 2026 · مالك التطبيق: MedReminder</p>
+  </div>
+
+  <!-- ============ ENGLISH ============ -->
+  <div class="lang-en">
+    <div class="card">
+      <p><b>MedReminder</b> respects your privacy and is committed to protecting it. This policy explains what data we collect, and how we use and protect it.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">1</span> Data We Collect</h2>
+      <p>We collect the minimum data needed to run the app:</p>
+      <ul>
+        <li><b>Email address:</b> when you create an account or sign in (via email or Google).</li>
+        <li><b>Medication data:</b> medicine names, doses, and times that you enter yourself.</li>
+        <li><b>Account ID:</b> a unique identifier linking your data to your account.</li>
+      </ul>
+      <div class="hi">We do not collect your location, your contacts, or any data from outside the app.</div>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">2</span> How We Use Your Data</h2>
+      <ul>
+        <li>To display your medications and remind you of dose times.</li>
+        <li>To securely store and sync your data to your account.</li>
+        <li>To verify your identity when you sign in.</li>
+      </ul>
+      <p>We never sell your data or share it with third parties for marketing.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">3</span> Where Your Data Is Stored</h2>
+      <p>Your data is stored securely on <b>Google Firebase</b> (Firestore & Authentication), a cloud platform by Google that follows strong security standards. Each user can only see their own data; no other user can access it.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">4</span> Notifications</h2>
+      <p>The app uses local notifications on your device to remind you of medication times. These notifications are generated on your device and do not pass through our servers.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">5</span> Your Rights</h2>
+      <ul>
+        <li>You can edit or delete any medication at any time within the app.</li>
+        <li>You can request permanent deletion of your account and all data by contacting us.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">6</span> Children's Privacy</h2>
+      <p>The app is not directed to children under 13, and we do not knowingly collect their data.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="n">7</span> Contact Us</h2>
+      <p>For any inquiry or to request deletion of your data, contact us at:</p>
+      <p><a class="mail" href="mailto:support@ascendrabyhosam.com">support@ascendrabyhosam.com</a></p>
+    </div>
+
+    <p class="updated">Last updated: July 2026 · App owner: MedReminder</p>
+  </div>
+
+</div>
+
+<div class="foot">© 2026 MedReminder</div>
+
+<script>
+function setLang(l){
+  document.body.classList.toggle('show-en', l==='en');
+  document.documentElement.lang = l;
+  document.documentElement.dir = l==='en' ? 'ltr' : 'rtl';
+  document.getElementById('btn-ar').classList.toggle('active', l==='ar');
+  document.getElementById('btn-en').classList.toggle('active', l==='en');
+}
+</script>
+</body>
+</html>
